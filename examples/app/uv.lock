@@ -1,0 +1,21 @@
+# Fictitious lockfile for the demo. Only the tables the tool reads are shown.
+version = 1
+requires-python = ">=3.11"
+
+[[package]]
+name = "pydantic-ai-slim"
+version = "2.79.0"
+source = { registry = "https://pypi.org/simple" }
+
+[package.optional-dependencies]
+mcp = [{ name = "mcp" }]
+
+[[package]]
+name = "pydantic-ai-harness"
+version = "0.78.2"
+source = { registry = "https://pypi.org/simple" }
+
+[[package]]
+name = "pydantic"
+version = "2.13.0"
+source = { registry = "https://pypi.org/simple" }
